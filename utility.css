@@ -1,0 +1,14 @@
+.b-t {
+  color: #000000;
+}
+.w-t {
+  color: #ffffff;
+}
+.center {
+  display: flex;
+  justify-content: center;
+}
+.h-c {
+  display: flex;
+  justify-content: center;
+}
